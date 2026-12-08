@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #D80428;
+  --color-vivid: #E0003F;
+  --color-charcoal: #3F403F;
+  --color-charcoal-deep: #252625;
+  --color-burgundy: #8A0000;
+  --color-coolgrey: #EDF2F4;
+  --color-offwhite: #F8F8FA;
+
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #3F403F;
+    background-color: #F8F8FA;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.blueprint-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(63, 64, 63, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(63, 64, 63, 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(248, 248, 250, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(248, 248, 250, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.blueprint-grid-crimson {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.hazard-hairline {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #D80428,
+    #D80428 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+.hazard-hairline-dark {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(63, 64, 63, 0.2),
+    rgba(63, 64, 63, 0.2) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+@keyframes hook-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-hook-bob {
+  animation: hook-bob 5.5s ease-in-out infinite;
+}
+
+@keyframes subtle-pulse-line {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-measure-line {
+  animation: subtle-pulse-line 3.6s ease-in-out infinite;
+}

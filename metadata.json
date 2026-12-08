@@ -1,0 +1,8 @@
+{
+  "name": "Ironcrest Crane & Lifting",
+  "description": "Premium crane rental and heavy lifting services for construction, infrastructure, manufacturing, and industrial machinery installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
