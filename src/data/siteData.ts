@@ -1,3 +1,5 @@
+import projectInfrastructureBridgeImg from '../assets/images/project_infrastructure_bridge_1795268092568.jpg';
+
 export type VisualVariant =
   | 'hero-bridge'
   | 'construction-materials'
@@ -119,8 +121,7 @@ export interface ResourceArticle {
   sections: { heading: string; body: string }[];
 }
 
-export const GENERATED_CRANE_PHOTO =
-  '/src/assets/images/project_infrastructure_bridge_1795268092568.jpg';
+export const GENERATED_CRANE_PHOTO = projectInfrastructureBridgeImg;
 
 export const COMPANY_INFO = {
   name: 'Ironcrest Crane & Lifting',
